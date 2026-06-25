@@ -12,7 +12,7 @@ function LoginForm() {
 
   return (
     <Form onSubmit={handleSubmit}>
-      <FormRow label="Email address" orientation="vertical">
+      <FormRow label="Email adress" orientation="vertical">
         <Input
           type="email"
           id="email"
